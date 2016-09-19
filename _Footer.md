@@ -1,1 +1,1 @@
-© 2016 CryptoCarbon Inc
+© 2016 CryptoCarbon Global Ltd
