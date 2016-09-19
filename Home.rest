@@ -1,4 +1,4 @@
-EToken is a smart contract, built using [Ethereum cryptocurrency network](https://ethereum.org/) and [Solidity programming language](https://solidity.readthedocs.io/en/latest/) by [Ambisafe](https://ambisafe.co/).
+EToken is a smart contract, built using [Ethereum cryptocurrency network](https://ethereum.org/) and [Solidity programming language](https://solidity.readthedocs.io/en/latest/) by [CryptoCarbon](https://cryptocarbon.co.uk/).
 
 It has rich set of features and designed for financial institutions to issue pegged assets on top of ethereum network.
 
